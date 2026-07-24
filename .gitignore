@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.log
